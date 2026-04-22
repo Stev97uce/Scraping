@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.python-version
+.env
+.env.local
+storage/
+output/
+playwright-report/
+test-results/
+*.pyc
